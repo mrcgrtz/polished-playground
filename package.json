@@ -29,7 +29,7 @@
     "preact-cli": "^3.5.1",
     "prettier": "^3.9.10",
     "stylelint": "^17.16.0",
-    "stylelint-config-standard": "^40.0.0",
+    "stylelint-config-standard": "^41.1.0",
     "typescript": "^6.0.3",
     "xo": "^5.0.1"
   }
