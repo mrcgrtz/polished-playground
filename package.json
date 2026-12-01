@@ -28,7 +28,7 @@
     "postcss-styled-syntax": "^0.7.4",
     "preact-cli": "^3.5.1",
     "prettier": "^3.9.10",
-    "stylelint": "^17.16.0",
+    "stylelint": "^18.1.0",
     "stylelint-config-standard": "^40.0.0",
     "typescript": "^6.0.3",
     "xo": "^5.0.1"
