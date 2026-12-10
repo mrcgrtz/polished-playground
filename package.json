@@ -7,7 +7,7 @@
   "author": "Marc Görtz <git@marcgoertz.de> (https://marcgoertz.de/)",
   "type": "module",
   "engines": {
-    "node": ">=24"
+    "node": ">=26"
   },
   "scripts": {
     "format": "prettier --write .",
